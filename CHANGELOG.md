@@ -6,6 +6,16 @@ Project versioning adheres to [Semantic Versioning](http://semver.org/).
 Commit convention is based on [Conventional Commits](http://conventionalcommits.org).
 Change log format is based on [Keep a Changelog](http://keepachangelog.com/).
 
+## [1.9.2](https://github.com/zhujinrun/ikun-music-mobile/compare/v1.9.1...v1.9.2) - 2026-08-31
+
+### 新增
+
+- 添加歌曲到列表时，若目标列表已存在该歌曲，可直接在添加列表弹窗中移除
+
+### 其他
+
+- 更新 README 项目链接及徽章
+
 ## [1.9.1](https://github.com/zhujinrun/ikun-music-mobile/compare/v1.9.0...v1.9.1) - 2026-06-06
 
 ### 新增
