@@ -6,6 +6,21 @@ Project versioning adheres to [Semantic Versioning](http://semver.org/).
 Commit convention is based on [Conventional Commits](http://conventionalcommits.org).
 Change log format is based on [Keep a Changelog](http://keepachangelog.com/).
 
+## [1.9.3](https://github.com/zhujinrun/ikun-music-mobile/compare/v1.9.2...v1.9.3) - 2026-11-28
+
+### 新增
+
+- 预置在线音源列表改为解析音源仓库 README 动态生成，音源增删无需发版
+
+### 优化
+
+- 预置音源支持多镜像并发竞速下载，先返回有效内容者胜出，避免单通道不可用时长等待
+- 记忆上次可用的镜像通道，后续导入优先命中
+
+### 修复
+
+- 修复镜像返回 200 错误页面时被误当作音源脚本导入的问题
+
 ## [1.9.2](https://github.com/zhujinrun/ikun-music-mobile/compare/v1.9.1...v1.9.2) - 2026-08-31
 
 ### 新增
